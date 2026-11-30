@@ -277,6 +277,9 @@ set autoread
 
 autocmd FileType cpp :setlocal shiftwidth=2 tabstop=2 softtabstop=2
 
+" Add the fixed-width type aliases (see the C++ lang spec) as cType
+autocmd FileType cpp :syn keyword	cType	i8 u8 i32 u32 i64 u64 f32 f64 isize usize
+
 " Highlight field (-> or .) for c and adjust the colors for it
 autocmd FileType cpp :syn match cField /\(->\|\.\)\<\k\+\>/
 autocmd FileType cpp :hi cField ctermfg=Green
