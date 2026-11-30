@@ -295,6 +295,8 @@ autocmd FileType cpp :hi link cFunction Function
 " (instead of just the keywords)
 autocmd FileType cpp :syn clear cStructure
 autocmd FileType cpp :syn clear cppStructure
+" Re-add template/typename (cleared above, not covered by cStructureType).
+autocmd FileType cpp :syn keyword cppStructure template typename
 autocmd FileType cpp :syn match cStructureType /\(struct\|union\|class\|enum\|namespace\) \<\k\+\>/
 autocmd FileType cpp :hi cStructureType ctermfg=Yellow
 
